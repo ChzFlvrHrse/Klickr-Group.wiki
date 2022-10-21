@@ -48,7 +48,7 @@
 ![Screen Shot 2022-10-21 at 6 00 14 PM](https://user-images.githubusercontent.com/99216902/197294922-f9e10978-e979-444e-9dfa-78b0602b9e75.png)
 
 
-## Carasoul Images on Details + tags
+## Carasoul Images on Details/ Additional Feature tags
 
 ![Screen Shot 2022-10-21 at 6 02 31 PM](https://user-images.githubusercontent.com/99216902/197295213-f5a2d2bb-0b48-42df-8323-6426cb659e61.png)
 
