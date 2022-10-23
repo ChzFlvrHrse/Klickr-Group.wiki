@@ -51,10 +51,7 @@ Markdown
 * While on any page of the site:
    * I can log out of my account and be redirected to a splash page showing all Images so that I can easily log out to keep my information secure.
 
-### Create Comments
-* As a logged-in user, I want to be able to post new comments.
-* I can write and submit a new comment.
-* So that I can share my thoughts and memes with my friends.
+
 
 Viewing Images
 As a logged-in or logged-out user, I want to be able to view a selection of all the Images.
@@ -81,6 +78,11 @@ So that I can fix any errors I make in my images.
 
 Viewing Comments
 * As a logged-in or logged-out user, I want to be able to view a selection of all the comments.
+
+### Create Comments
+* As a logged-in user, I want to be able to post new comments.
+* I can write and submit a new comment.
+* So that I can share my thoughts and memes with my friends.
 
 ### When I'm on the / page:
  * I can view all the most recently posted comments.
